@@ -70,8 +70,6 @@
         "camelcase",
         "no-console",
         "no-import-prefix",
-        "no-node-globals",
-        "no-process-global",
         "no-sync-fn-in-async-fn",
         "single-var-declarator"
       ],
